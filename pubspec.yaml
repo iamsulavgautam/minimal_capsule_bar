@@ -1,0 +1,32 @@
+name: minimal_capsule_bar
+description: >-
+  A minimal, frosted capsule bottom navigation bar that floats above your
+  content, with light and dark styles and reduced motion support.
+version: 0.1.0
+repository: https://github.com/iamsulavgautam/minimal_capsule_bar
+issue_tracker: https://github.com/iamsulavgautam/minimal_capsule_bar/issues
+topics:
+  - bottom-navigation
+  - navigation-bar
+  - navigation
+  - ui
+  - widget
+screenshots:
+  - description: The bar in light mode, blurring the page behind it.
+    path: screenshots/light.png
+  - description: The bar in dark mode.
+    path: screenshots/dark.png
+
+environment:
+  sdk: ^3.12.0
+  flutter: ">=3.44.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
